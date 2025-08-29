@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme{
+    --color-lasallerojo:#D62828;
+    --color-lasalleAzul:#003049;
+    --color-lasalleBlanco: #ffffff;
+}
